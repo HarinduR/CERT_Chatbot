@@ -1,0 +1,5 @@
+services: ["VPN", "Email", "Network", "Identity", "Endpoint"]
+impact_levels: ["High", "Medium", "Low"]
+urgency_levels: ["High", "Medium", "Low"]
+confirm: ["Continue", "Change"]
+handover: ["Talk to an agent"]

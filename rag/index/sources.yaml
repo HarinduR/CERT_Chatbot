@@ -1,0 +1,36 @@
+# rag/index/sources.yaml
+- kb_id: KB-34
+  title: Email Password Reset
+  language: en
+  path: kb/kb-34-email-password-reset.en.md
+  url: https://kb.example.lk/email-password-reset
+  updated_at: 2025-10-01T00:00:00Z
+  tags: ["email", "password", "account"]
+  access_level: public
+
+- kb_id: KB-34
+  title: Email Password Reset (Sinhala)
+  language: si
+  path: kb/kb-34-email-password-reset.si.md
+  url: https://kb.example.lk/email-password-reset-si
+  updated_at: 2025-10-01T00:00:00Z
+  tags: ["email", "password", "si"]
+  access_level: public
+
+- kb_id: KB-34
+  title: Email Password Reset (Tamil)
+  language: ta
+  path: kb/kb-34-email-password-reset.ta.md
+  url: https://kb.example.lk/email-password-reset-ta
+  updated_at: 2025-10-01T00:00:00Z
+  tags: ["email", "password", "ta"]
+  access_level: public
+
+- kb_id: KB-12
+  title: VPN Troubleshooting (WFH)
+  language: en
+  path: kb/kb-12-vpn-troubleshooting.en.md
+  url: https://kb.example.lk/vpn-troubleshoot
+  updated_at: 2025-09-20T00:00:00Z
+  tags: ["vpn", "network", "wfh"]
+  access_level: public

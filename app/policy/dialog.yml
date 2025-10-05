@@ -1,0 +1,20 @@
+loop_limits:
+  per_slot_max_clarify: 2
+  total_turns_per_intent: 8
+
+timeouts:
+  external_call_ms: 1500
+  overall_classify_ms: 1500
+
+handover_triggers:
+  explicit_keywords: ["agent", "human", "transfer", "speak to agent"]
+  repeated_low_confidence: 2
+  safety_flag: true
+
+confirmation:
+  enabled: true
+  keys:
+    incident.create: confirm_incident
+    ticket.status: confirm_status
+    ticket.update: confirm_update
+    faq.info: confirm_faq

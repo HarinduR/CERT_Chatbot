@@ -1,0 +1,55 @@
+incident.create:
+  required:
+    - name: service
+      ask_key: ask_service
+      validate: service_dict      # uses map_service
+      hint: ["VPN", "Email", "Network"]
+      quick_replies_from: services
+    - name: description
+      ask_key: ask_description
+      validate: non_empty
+  optional:
+    - name: impact
+      ask_key: ask_impact
+      quick_replies_from: impact_levels
+    - name: urgency
+      ask_key: ask_urgency
+      quick_replies_from: urgency_levels
+    - name: email
+      ask_key: ask_email
+      validate: email_regex
+    - name: phone
+      ask_key: ask_phone
+      validate: phone_lk
+  confirm_key: confirm_incident
+
+ticket.status:
+  required:
+    - name: ticket_id
+      ask_key: ask_ticket_id
+      validate: ticket_regex
+  fallbacks:
+    - discriminator: email
+      ask_key: ask_email
+      validate: email_regex
+    - discriminator: phone
+      ask_key: ask_phone
+      validate: phone_lk
+  confirm_key: confirm_status
+
+ticket.update:
+  required:
+    - name: ticket_id
+      ask_key: ask_ticket_id
+      validate: ticket_regex
+    - name: update_text
+      ask_key: ask_update_text
+      validate: non_empty
+  confirm_key: confirm_update
+
+faq.info:
+  required:
+    - name: query
+      ask_key: ask_query
+      validate: non_empty
+  confirm_key: confirm_faq

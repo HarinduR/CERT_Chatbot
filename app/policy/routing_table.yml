@@ -1,0 +1,34 @@
+- intent: faq.info
+  conditions:
+    missing_slots: []
+    min_confidence: 0.55
+  action: answer_from_kb
+
+- intent: incident.create
+  conditions:
+    missing_slots: []
+    min_confidence: 0.55
+  action: create_ticket
+
+- intent: ticket.status
+  conditions:
+    missing_slots: []
+    min_confidence: 0.55
+  action: update_ticket
+
+- intent: ticket.update
+  conditions:
+    missing_slots: []
+    min_confidence: 0.55
+  action: update_ticket
+
+# fallbacks
+- intent: any
+  conditions:
+    low_confidence: true
+  action: ask_clarify
+
+- intent: any
+  conditions:
+    safety_flag: true
+  action: handover
